@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Menu-bar app that notices brownouts and internet drops, protects work, and keeps a local outage log."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = "PolyForm-Noncommercial-1.0.0"
 authors = [{ name = "Wesley Siebenthal" }]
 keywords = ["brownout", "outage", "tray", "battery"]
 classifiers = [

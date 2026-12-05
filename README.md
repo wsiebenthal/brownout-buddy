@@ -244,12 +244,18 @@ Issues that match the roadmap are drafted in [docs/issues/](docs/issues/README.m
 
 ## License
 
-[MIT](LICENSE). Copyright (c) 2026 Wesley Siebenthal.
+Copyright (c) 2026 Wesley Siebenthal.
+
+From this commit on, Brownout Buddy is licensed under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) ([LICENSE](LICENSE), SPDX `PolyForm-Noncommercial-1.0.0`). Personal, hobby, educational, and research use is free. Commercial use needs written permission from Wesley Siebenthal.
+
+Companies that want to use it commercially should contact Wesley through his GitHub profile (https://github.com/wsiebenthal) or by opening an issue. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+
+Versions released before this change remain available under the MIT license. This change applies from this commit on.
 
 ## Credit
 
-Brownout Buddy was created by [Wesley Siebenthal](https://github.com/wsiebenthal). If you use it in a product, a fork, an experiment or a paper, please credit "Brownout Buddy by Wesley Siebenthal" and link back to this repository. This is a request, not a license condition; the MIT license only requires keeping the copyright notice.
+Brownout Buddy was created by [Wesley Siebenthal](https://github.com/wsiebenthal). If you use it in a product, a fork, an experiment or a paper, please credit "Brownout Buddy by Wesley Siebenthal" and link back to this repository. This is a request, not a license condition. Copies of the software must still include the license terms and the required notice.
 
 GitHub's "Cite this repository" button uses [CITATION.cff](CITATION.cff).
 
-The MIT license covers the code, not the name. Please don't call a fork or a product "Brownout Buddy" or use its logo in a way that suggests it is the official project.
+The license covers the code, not the name. Please don't call a fork or a product "Brownout Buddy" or use its logo in a way that suggests it is the official project.
