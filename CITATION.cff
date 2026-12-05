@@ -6,6 +6,6 @@ type: software
 authors:
   - given-names: Wesley
     family-names: Siebenthal
-license: MIT
+license: PolyForm-Noncommercial-1.0.0
 repository-code: "https://github.com/wsiebenthal/brownout-buddy"
 version: 0.1.0
